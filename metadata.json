@@ -1,0 +1,5 @@
+{
+  "name": "Second Brain AI",
+  "description": "A personal AI companion that ingests documents, audio, and web content to serve as your second brain. Features a multi-modal ingestion pipeline and intelligent RAG-based Q&A.",
+  "requestFramePermissions": []
+}
